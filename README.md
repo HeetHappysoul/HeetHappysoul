@@ -20,9 +20,9 @@ All the data is synthetic, and this is a personal project. Python, Gemini, LangG
 
 ## Other projects
 
-**[ULTRON](https://github.com/HeetHappysoul/ULTRON/tree/main)** (in progress): a Windows desktop assistant in Python. It turns typed commands into checked, step-by-step actions and shows the plan before anything runs. 216 automated tests. Offline speech-to-text is being tested.
+**[RAG_Search](https://github.com/HeetHappysoul/RAG_Search)** (working prototype): answers questions about long financial PDFs, using only the document's text. On 20 test questions, hybrid search found the evidence for 14, or 6 when they were reworded. The accuracy of the AI's answers isn't measured yet. FastAPI, ChromaDB, Gemini.
 
-**[TaskFlow](https://github.com/HeetHappysoul/TaskFlow)**: a browser to-do app with a productivity heatmap. [Live demo](https://task-flow-topaz-eight.vercel.app).
+**[ULTRON](https://github.com/HeetHappysoul/ULTRON/tree/main)** (in progress): a Windows desktop assistant in Python. It turns typed commands into checked, step-by-step actions and shows the plan before anything runs. 216 automated tests. Offline speech-to-text is being tested.
 
 ## Experience
 
