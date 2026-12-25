@@ -12,9 +12,9 @@ I'm looking for a **Summer 2027 internship** in GenAI, AI automation or fintech,
 
 [![A forged turnover figure, found by BidLens and highlighted in the document](https://raw.githubusercontent.com/HeetHappysoul/SIH26100/main/docs/images/proof.jpg)](https://sih26100-hjclqmbsdcxkhnr3kgypz5.streamlit.app/)
 
-- **Tested blind, twice.** It got 17 of 30 bidders right the first time. I traced most of the misses to the code, fixed them, froze the code and tested on 30 new bidders: 25 of 30.
-- **Careful by design.** The second test caught all 13 planted faults. Neither test showed a bad bidder as safe.
-- **Built to be checked.** 248 automated tests, CI on Windows and Linux, and a Docker image.
+- **Tested blind, three times.** Each test used 30 new synthetic bidders and frozen code. It got 17 right, then 25, then 28. In the last test, 12 bidders sent scans.
+- **Careful by design.** The last two tests caught all 13 planted faults. No test showed a bad bidder as safe.
+- **Built to be checked.** 284 automated tests, CI on Windows and Linux, and a Docker image.
 
 All the data is synthetic, and this is a personal project. Python, Gemini, LangGraph, Pydantic, Streamlit, SQLite.
 
