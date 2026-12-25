@@ -18,7 +18,9 @@ I'm looking for a **Summer 2027 internship** in GenAI, AI automation or fintech,
 
 All the data is synthetic, and this is a personal project. Python, Gemini, LangGraph, Pydantic, Streamlit, SQLite.
 
-## Another project
+## Other projects
+
+**[ULTRON](https://github.com/HeetHappysoul/ULTRON/tree/main)** (in progress): a Windows desktop assistant in Python. It turns typed commands into checked, step-by-step actions and shows the plan before anything runs. 216 automated tests. Offline speech-to-text is being tested.
 
 **[TaskFlow](https://github.com/HeetHappysoul/TaskFlow)**: a browser to-do app with a productivity heatmap. [Live demo](https://task-flow-topaz-eight.vercel.app).
 
