@@ -20,7 +20,7 @@ All the data is synthetic, and this is a personal project. Python, Gemini, LangG
 
 ## Other projects
 
-**[RAG_Search](https://github.com/HeetHappysoul/RAG_Search)** (working prototype): answers questions about long financial PDFs, using only the document's text. On 20 test questions, hybrid search found the evidence for 14, or 6 when they were reworded. The accuracy of the AI's answers isn't measured yet. FastAPI, ChromaDB, Gemini.
+**[RAG_Search](https://github.com/HeetHappysoul/RAG_Search)** (working prototype): answers questions about long financial PDFs, using only the document's text. On 50 unseen questions, vector search with re-ranking found the evidence for 45, or 43 when they were reworded. The accuracy of the AI's answers isn't measured yet. FastAPI, ChromaDB, Gemini.
 
 **[ULTRON](https://github.com/HeetHappysoul/ULTRON/tree/main)** (in progress): a Windows desktop assistant in Python. It turns typed commands into checked, step-by-step actions and shows the plan before anything runs. 216 automated tests. Offline speech-to-text is being tested.
 
