@@ -29,9 +29,11 @@ On 50 unseen questions, each asked two ways, my first version found the right pa
 
 ### [Ultron](https://github.com/HeetHappysoul/ULTRON) (working prototype)
 
-A voice assistant for Windows. Hold a key or say "Ultron", and it opens apps, types into text boxes, searches the web and sets timers. Speech recognition runs offline on the CPU, and risky actions ask first.
+A voice assistant for Windows. Hold a key or say "Ultron", and it opens and closes apps, types into text boxes, clicks things on the screen by name, searches the web and sets timers. Speech recognition runs offline on the CPU. Risky actions ask first, and it refuses to click Delete or Buy.
 
-In its latest blind test, with clear computer-generated voices, it got 68 of 100 commands right and asked before acting on 20 more. It never acted on ordinary talk. 647 automated tests. Python, Moonshine.
+In its latest blind test, with clear computer-generated voices, it got 68 of 100 commands right and asked before acting on 20 more. It never acted on ordinary talk.
+
+I then stress-tested it to find where it lagged. A click on a page with 12,000 links and buttons went from 0.72 to 0.08 seconds, because it now reads the screen while you're still talking. 788 automated tests. Python, Moonshine, Windows UI Automation.
 
 ## Also built
 
