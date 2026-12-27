@@ -21,11 +21,15 @@ All the bidders are synthetic, so I expect real documents to be harder. Python, 
 
 ## Other AI projects
 
-### [RAG_Search](https://github.com/HeetHappysoul/RAG_Search) (working prototype)
+### Promise Checker
 
-Answers questions about long financial PDFs, using only the document's text. I wrote it without LangChain so I could measure each step.
+**Managers give targets on earnings calls. This checks whether they met them.** It reads the calls of listed Indian companies, finds each promise with a number, looks up what the company reported later, and shows both quotes side by side.
 
-On 50 unseen questions, each asked two ways, my first version found the right passages 45 times out of 100. The current one finds them 88 times, and plain keyword search 74. **I haven't measured the final answers yet.** Python, FastAPI, ChromaDB, Gemini.
+**[See the results](https://heethappysoul.github.io/RAG_Search/)** | **[See the code](https://github.com/HeetHappysoul/RAG_Search)**
+
+I locked the code and tested it on 7 companies it had never seen. It got 28 of 46 promises right and never wrongly said that a company missed one. My earlier RAG version got 22 right and made that mistake 4 times. **AI wrote the answer key, and no person has checked it yet.** It is weak at counts, such as new hospital beds.
+
+The AI has to quote the filing, and plain code works out the verdict. 141 automated tests. Python, Gemini, PostgreSQL with pgvector, MCP.
 
 ### [Ultron](https://github.com/HeetHappysoul/ULTRON) (working prototype)
 
@@ -46,8 +50,8 @@ I then stress-tested it to find where it lagged. A click on a page with 12,000 l
 
 ## Tools I use
 
-- **AI:** Gemini, OpenAI and Claude APIs, LangGraph, RAG, ChromaDB
-- **Code:** Python, SQL, JavaScript, FastAPI, Pydantic, Streamlit, pytest
+- **AI:** Gemini, OpenAI and Claude APIs, LangGraph, RAG, MCP, pgvector, ChromaDB
+- **Code:** Python, SQL, JavaScript, PostgreSQL, FastAPI, Pydantic, Streamlit, pytest
 - **Running it:** Docker, GitHub Actions, AWS, Cloudflare Workers, n8n
 
 ## How I work
