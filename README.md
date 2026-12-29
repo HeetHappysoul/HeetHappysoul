@@ -21,6 +21,16 @@ All the bidders are synthetic, so I expect real documents to be harder. Python, 
 
 ## Other AI projects
 
+### Shield
+
+**A scanned PDF can show one number and give an AI another. Shield compares the two.** It reads the page with OCR, compares that with the hidden text behind the scan, and a small model I trained ranks each difference. A person decides.
+
+**[See the code](https://github.com/HeetHappysoul/shield-pdf)**
+
+In its latest blind test, on 225 made-up scans it had never seen, it flagged 83 of 90 changed files and wrongly marked 9 of 135 honest ones as serious. The version before did that to 44. **It's still cautious:** 61 more honest files got "needs a look".
+
+141 automated tests. Python, OCR, scikit-learn.
+
 ### Promise Checker
 
 **Managers give targets on earnings calls. This checks whether they met them.** It reads the calls of listed Indian companies, finds each promise with a number, looks up what the company reported later, and shows both quotes side by side.
@@ -50,7 +60,7 @@ I then stress-tested it to find where it lagged. A click on a page with 12,000 l
 
 ## Tools I use
 
-- **AI:** Gemini, OpenAI and Claude APIs, LangGraph, RAG, MCP, pgvector, ChromaDB
+- **AI:** Gemini, OpenAI and Claude APIs, LangGraph, RAG, MCP, pgvector, ChromaDB, scikit-learn, OCR
 - **Code:** Python, SQL, JavaScript, PostgreSQL, FastAPI, Pydantic, Streamlit, pytest
 - **Running it:** Docker, GitHub Actions, AWS, Cloudflare Workers, n8n
 
