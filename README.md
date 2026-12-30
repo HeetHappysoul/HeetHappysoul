@@ -15,7 +15,7 @@ I'm looking for an **internship** in GenAI, AI automation or fintech, in Mumbai 
 - **Tested blind, three times.** Each test used 30 new made-up bidders and frozen code. It got 17 right, then 25, then 28. A regex baseline got 11 on the last one.
 - **What went wrong first.** In test 1 the AI copied almost everything correctly, but my code couldn't read "250 Lakh rupees".
 - **No bad bidder was passed as safe** in any test. The last two tests caught all 13 planted faults.
-- **284 automated tests**, CI on Windows and Linux, offline OCR for scans, and a Docker image.
+- **355 automated tests**, CI on Windows and Linux, offline OCR for scans, and a Docker image.
 
 All the bidders are synthetic, so I expect real documents to be harder. Python, Gemini, LangGraph, Pydantic, Streamlit, SQLite.
 
