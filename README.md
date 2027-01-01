@@ -42,7 +42,7 @@ All the bidders are synthetic, so I expect real documents to be harder. Python, 
 
 In two blind tests on 17 companies it had never seen, it got 57 of 108 promises right and wrongly said once that a company missed one. My earlier RAG version got 36 right and made that mistake 6 times. **AI wrote the answer key, and no person has checked it yet.** It is weak at debt targets, and it leaves most real misses undecided or doesn't find them.
 
-The AI has to quote the filing, and plain code works out the verdict. 253 automated tests. Python, Gemini, PostgreSQL with pgvector, MCP.
+The AI has to quote the filing, and plain code works out the verdict. 271 automated tests. Python, Gemini, PostgreSQL with pgvector, MCP.
 
 ### [Ultron](https://github.com/HeetHappysoul/ULTRON) (working prototype)
 
