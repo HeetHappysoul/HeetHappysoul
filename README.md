@@ -23,13 +23,16 @@ All the bidders are synthetic, so I expect real documents to be harder. Python, 
 
 ### Shield
 
-**A scanned PDF can show one number and give an AI another. Shield compares the two.** It reads the page with OCR, compares that with the hidden text behind the scan, and a small model I trained ranks each difference. A person decides.
+**A PDF can show one number and give an AI another. Shield compares the two.** It reads the page with OCR, compares that with the text stored in the file, and a small model I trained ranks each difference. A person decides.
 
 **[See the code](https://github.com/HeetHappysoul/shield-pdf)**
 
-In its latest blind test, on 225 made-up scans it had never seen, it flagged 83 of 90 changed files and wrongly marked 9 of 135 honest ones as serious. The version before did that to 44. **It's still cautious:** 61 more honest files got "needs a look".
+- **Scans.** In a blind test on 225 made-up scans, it flagged 83 of 90 changed files and wrongly marked 9 of 135 honest ones as serious. 61 more honest files got "needs a look".
+- **What went wrong.** A review found that a small picture pasted over a number in a normal PDF got past it. I had only thought of scans, and so had my tests.
+- **After the fix.** In a new blind test on 200 normal PDFs, it marked 75 of 100 changed files as serious. The version before got 0. It wrongly marked 1 of 100 honest files, and 31 more need a look.
+- **Still weak at units.** It mostly misses a small change such as "kg" to "t".
 
-141 automated tests. Python, OCR, scikit-learn.
+193 automated tests. Python, OCR, scikit-learn.
 
 ### Promise Checker
 
